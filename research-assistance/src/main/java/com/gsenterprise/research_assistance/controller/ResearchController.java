@@ -16,7 +16,7 @@ import lombok.AllArgsConstructor;
 import reactor.core.publisher.Mono;
 
 @RestController
-@RequestMapping("/api/research")
+@RequestMapping("/api/research/v1")
 @CrossOrigin(origins = "*")
 @AllArgsConstructor
 public class ResearchController {
